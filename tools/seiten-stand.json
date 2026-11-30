@@ -300,14 +300,6 @@
 "hash": "303256c0f1c09d02c3f10b05f181e909015a98a8",
 "stand": "2026-11-02"
 },
-"/ratgeber/erste-hilfe-fuehrerschein-klassen/": {
-"hash": "a38844e48cb2d4826d89986fc36ac0afaf50743c",
-"stand": "2026-11-02"
-},
-"/ratgeber/erste-hilfe-fuehrerschein-lsm-alt/": {
-"hash": "c1896b45bdfb25631a92ec4d21f618b4e60a31e9",
-"stand": "2026-11-02"
-},
 "/ratgeber/erste-hilfe-fuehrerschein/": {
 "hash": "f278f400c5960d6ac45dcf8e3468810908e9c6b3",
 "quellen": [
@@ -360,10 +352,6 @@
 },
 "/ratgeber/erste-hilfe-koffer-inhalt/": {
 "hash": "a7d1cc0ae51bca06c9f0796c31c4bc31642a7330",
-"stand": "2026-11-02"
-},
-"/ratgeber/erste-hilfe-kurs-fuehrerschein-gueltigkeit/": {
-"hash": "9606f7e59bcb9dc105b2e721bb04b8bfd4fccc9b",
 "stand": "2026-11-02"
 },
 "/ratgeber/erste-hilfe-kurs-gueltigkeit/": {
