@@ -17,7 +17,7 @@ Stand: 22. Nov. 2026 (letzte inhaltliche Änderung)
 
 ### Erste-Hilfe-Ausbildung
 Seite: https://www.erstehilfekurse.online/kurse/erste-hilfe-ausbildung/
-Grundkurs (9 UE) für Führerschein, Betrieb und Alltag. Dauer: 1 Tag (9 Unterrichtseinheiten). Gültig: Führerschein: keine gesetzliche Ablauffrist (§ 19 FeV) · Betrieb: 2 Jahre. Kosten: Preis im Kursfinder (selbst · Betrieb/BG).
+Grundkurs (9 UE) für Führerschein, Betrieb und Alltag. Dauer: 1 Tag (9 Unterrichtseinheiten). Gültig: Führerschein-Antrag: unbefristet (§ 76 Nr. 11a FeV) · Betrieb: 2 Jahre. Kosten: Preis im Kursfinder (selbst · Betrieb/BG).
 Für wen: Fahrschüler:innen — alle Führerscheinklassen (A, B, C, D …); Neue betriebliche Ersthelfer:innen nach DGUV Vorschrift 1; Übungsleiter:innen und Vereine; Alle, die im Notfall handlungsfähig sein wollen.
 Inhalte: Absichern, Eigenschutz, Notruf 112; Bewusstlosigkeit und stabile Seitenlage; Herz-Lungen-Wiederbelebung und AED; Starke Blutungen, Schock, Wundversorgung; Knochenbrüche, Verbrennungen, Vergiftungen; Herzinfarkt, Schlaganfall, Krampfanfall.
 Frage: Reicht dieser eine Kurs für den Führerschein?
@@ -146,7 +146,7 @@ Antwort: Betrieben wird erstehilfekurse.online von Personal Paramedic e.K., Ausb
 
 ## Ratgeber
 - [Welcher Erste-Hilfe-Kurs zählt wofür — und welcher ist nur ein Zusatz?](https://www.erstehilfekurse.online/ratgeber/welcher-kurs-zaehlt-wofuer/): Führerschein, Betrieb, Kita, privat: Nur bestimmte Kurse gelten als anerkannter Ersthelfer-Nachweis. Was zählt und was nur ergänzt — mit Fundstellen.
-- [Erste-Hilfe-Kurs für den Führerschein: Was gilt 2026?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-fuehrerschein/): Ein Kurs, alle Klassen, keine gesetzliche Ablauffrist — die wichtigsten Fragen rund um den Erste-Hilfe-Nachweis für die Fahrerlaubnis.
+- [Erste-Hilfe-Kurs für den Führerschein: Was gilt 2026?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-fuehrerschein/): Ein Kurs, alle Klassen, Nachweis beim Führerschein-Antrag unbefristet (§ 76 Nr. 11a FeV) — die wichtigsten Fragen rund um den Erste-Hilfe-Nachweis für die Fahrerlaubnis.
 - [Betriebliche Ersthelfer: Wie viele braucht ein Betrieb?](https://www.erstehilfekurse.online/ratgeber/betriebliche-ersthelfer/): Die Richtwerte aus der DGUV Vorschrift 1 — und warum „Pflicht“ und „Prozentwert“ nicht dasselbe sind.
 - [Wann muss ich meinen Erste-Hilfe-Kurs auffrischen?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-auffrischung/): Führerschein, Betrieb, Lehrkraft — die Fristen unterscheiden sich. Ein Überblick plus Auffrischungs-Rechner.
 - [Erste Hilfe in Kita und Schule: Welcher Kurs ist der richtige?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-kita-schule/): Warum für pädagogische Fachkräfte ein eigener Kurs sinnvoll ist — und wer ihn bezahlt.
@@ -159,7 +159,7 @@ Antwort: Betrieben wird erstehilfekurse.online von Personal Paramedic e.K., Ausb
 - [Kann ich den Erste-Hilfe-Kurs online machen?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-kurs-online/): Kurz: Nein — der anerkannte Erste-Hilfe-Kurs ist ein Präsenzkurs mit praktischen Übungen. Was das „.online“wirklich meint und was du digital erledigen kannst.
 - [Wie kurzfristig bekomme ich einen Erste-Hilfe-Kurs-Termin?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-kurs-kurzfristig/): Oft sehr kurzfristig: Freie Einzelplätze kannst du sofort online buchen, für einen Kurs im Betrieb gibt es meist schnell eine Rückmeldung.
 - [Was muss ich zum Erste-Hilfe-Kurs mitbringen?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-kurs-was-mitbringen/): Wenig: Ausweis, bequeme Kleidung und — wenn vorhanden — deine Buchungsbestätigung. Material und Vorwissen brauchst du nicht.
-- [Erste-Hilfe-Kurs Gültigkeit: Wie lange ist er gültig?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-kurs-gueltigkeit/): Kommt auf den Zweck an: Für den Führerschein keine gesetzliche Ablauffrist, im Betrieb 2 Jahre, als Lehrkraft 3 Jahre. Der Überblick mit Fundstellen.
+- [Erste-Hilfe-Kurs Gültigkeit: Wie lange ist er gültig?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-kurs-gueltigkeit/): Kommt auf den Zweck an: Für den Führerschein-Antrag unbefristet (§ 76 Nr. 11a FeV), im Betrieb 2 Jahre, als Lehrkraft 3 Jahre. Der Überblick mit Fundstellen.
 - [Erste-Hilfe-Koffer Inhalt: Was muss rein (DIN 13157/13169)?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-koffer-inhalt/): Der Betriebs-Verbandkasten muss den Inhalt nach DIN 13157 (klein) bzw. DIN 13169 (groß) enthalten. Was drin ist, wie viele der Betrieb braucht.
 - [Ersthelfer im Betrieb: Aufgaben, Rechte und Pflichten](https://www.erstehilfekurse.online/ratgeber/ersthelfer-im-betrieb-aufgaben-rechte/): Was darf und muss ein betrieblicher Ersthelfer? Aufgaben, Versicherungsschutz und Haftung — verständlich erklärt, mit den passenden Paragrafen.
 - [Erste Hilfe für Verein und Ehrenamt: Welcher Kurs passt?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-verein-ehrenamt/): Für die meisten im Verein reicht die Erste-Hilfe-Ausbildung (9 UE); für einen organisierten Sanitätsdienst braucht es die Sanitätshelfer-Ausbildung.
