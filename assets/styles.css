@@ -14,3 +14,7 @@
 .ad-net:not(.ad-empty) ins.adsbygoogle{min-height:250px}
 .ad-net ins.adsbygoogle iframe{display:block;margin:0 auto!important;max-width:100%!important}
 @media (max-width:480px){.ad-net{padding:10px 8px 12px}}
+
+/* WA-008 (Jurist Nr. 201): beide Banner-Schaltflächen gleichwertig (gleiche Größe, Farbe, Rahmen) */
+.cc-actions .btn.ghost,.cc-actions .btn.primary{background:transparent!important;color:var(--brand-lo)!important;border:1.5px solid var(--brand-lo)!important;box-shadow:none!important;font-weight:600}
+.cc-actions .btn.ghost:hover,.cc-actions .btn.primary:hover{background:var(--bg-tint)}
