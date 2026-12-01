@@ -125,7 +125,7 @@
   // Muss mit der vorgerenderten Fassung (Generator, termine_prerender) übereinstimmen.
   function veranstHinweis(list) {
     if (!list.some(function (k) { return orgOf(k) === 'bww'; })) return '';
-    return '<p class="termine-veranst muted" style="font-size:.9rem;margin:0 0 14px"><b>Veranstalter:</b> BWW UG (haftungsbeschränkt), Worbiser Straße 2, 37115 Duderstadt. ' +
+    return '<p class="termine-veranst muted" style="font-size:.9rem;margin:0 0 14px"><b>Veranstalter dieses Kurses:</b> BWW UG (haftungsbeschränkt), Ausbildungsstelle Erste Hilfe (Kennziffer 8.2122), Worbiser Straße 2, 37115 Duderstadt. ' +
       'Impressum des Veranstalters (<a href="https://www.multiplikatorenstelle.de/impressum/" rel="noopener" target="_blank">https://www.multiplikatorenstelle.de/impressum/</a>). ' +
       'Es gelten die AGB (<a href="https://www.multiplikatorenstelle.de/agb/" rel="noopener" target="_blank">https://www.multiplikatorenstelle.de/agb/</a>) ' +
       'und die Widerrufsbelehrung (<a href="https://www.multiplikatorenstelle.de/widerruf/" rel="noopener" target="_blank">https://www.multiplikatorenstelle.de/widerruf/</a>) des Veranstalters. ' +
