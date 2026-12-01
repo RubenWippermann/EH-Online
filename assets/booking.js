@@ -193,7 +193,7 @@
 
     var zeit  = k.uhrzeit ? esc(k.uhrzeit) + (k.uhrzeit_ende ? '–' + esc(k.uhrzeit_ende) : '') + ' Uhr' : '';
     if (k.kursart === 'BH') zeit = '4 UE';   // Brandschutzhelfer: Terminzeiten im Kurssystem werden korrigiert, bis dahin Dauer in UE
-    var preis = (k.preis != null && k.preis !== '') ? esc(k.preis) + ' €' : 'auf Anfrage';
+    var preis = (k.preis != null && k.preis !== '') ? esc(k.preis) + '\u00a0€ p.\u00a0P.' : 'auf Anfrage';
     var voll  = !!k.ausgebucht;
     // KEINE konkrete Restplatz-Zahl: die Kapazität ist laut Kurssystem derzeit nicht belastbar
     // (plaetze_frei=0 heißt „gesperrt“ ODER „nie gepflegt“, Bedeutung kippt) → keine unbelegte
