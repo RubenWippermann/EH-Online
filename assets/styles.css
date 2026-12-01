@@ -18,3 +18,7 @@
 /* WA-008 (Jurist Nr. 201): beide Banner-Schaltflächen gleichwertig (gleiche Größe, Farbe, Rahmen) */
 .cc-actions .btn.ghost,.cc-actions .btn.primary{background:transparent!important;color:var(--brand-lo)!important;border:1.5px solid var(--brand-lo)!important;box-shadow:none!important;font-weight:600}
 .cc-actions .btn.ghost:hover,.cc-actions .btn.primary:hover{background:var(--bg-tint)}
+
+/* WA-049 (Web-Totalprüfung 01.12.): Etikett-/Hinweistexte nicht unter 14 px */
+.eyebrow,.k-badge,.tag,dt{font-size:.875rem}
+dt{font-size:.875rem!important}
