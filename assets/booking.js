@@ -125,7 +125,7 @@
   // Muss mit der vorgerenderten Fassung (Generator, termine_prerender) übereinstimmen.
   function veranstHinweis(list) {
     if (!list.some(function (k) { return orgOf(k) === 'bww'; })) return '';
-    return '<p class="termine-veranst muted" style="font-size:.9rem;margin:0 0 14px"><b>Veranstalter dieses Kurses:</b> BWW UG (haftungsbeschränkt), Ausbildungsstelle Erste Hilfe (Kennziffer 8.2122), Worbiser Straße 2, 37115 Duderstadt. ' +
+    return '<p class="termine-veranst muted" style="font-size:var(--fs-text);margin:0 0 14px"><b>Veranstalter dieses Kurses:</b> BWW UG (haftungsbeschränkt), Ausbildungsstelle Erste Hilfe (Kennziffer 8.2122), Worbiser Straße 2, 37115 Duderstadt. ' +
       'Impressum des Veranstalters (<a href="https://www.multiplikatorenstelle.de/impressum/" rel="noopener" target="_blank">https://www.multiplikatorenstelle.de/impressum/</a>). ' +
       'Es gelten die AGB (<a href="https://www.multiplikatorenstelle.de/agb/" rel="noopener" target="_blank">https://www.multiplikatorenstelle.de/agb/</a>) ' +
       'und die Widerrufsbelehrung (<a href="https://www.multiplikatorenstelle.de/widerruf/" rel="noopener" target="_blank">https://www.multiplikatorenstelle.de/widerruf/</a>) des Veranstalters. ' +
@@ -467,7 +467,7 @@
         '<button type="button" class="modal-x" aria-label="Schließen">&times;</button>' +
         '<h3 id="bkTitle">Weiter zur Buchung</h3>' +
         '<p class="m-sub" id="bkSub"></p>' +
-        '<p id="bkNote" style="margin:0 0 20px;font-size:.95rem;color:var(--ink-2)"></p>' +
+        '<p id="bkNote" style="margin:0 0 20px;font-size:var(--fs-base);color:var(--ink-2)"></p>' +
         '<a id="bkGo" class="btn primary block" rel="noopener" href="#">Weiter zur Buchung →</a>' +
         '<button type="button" class="btn ghost block bk-cancel" style="margin-top:10px">Abbrechen</button>' +
       '</div>';
@@ -564,9 +564,9 @@
       if (!list.length) { var s = el.closest('section'); if (s) s.remove(); return; }
       el.innerHTML = list.slice(0, 6).map(function (b) {
         var stars = '★★★★★'.slice(0, Math.max(1, Math.min(5, +b.sterne || 5)));
-        return '<figure class="card"><div style="color:var(--accent);font-size:1.05rem;letter-spacing:.08em">' + stars + '</div>' +
-          '<blockquote style="margin:12px 0 14px;font-size:1rem;color:var(--ink-2)">' + esc(b.text || '') + '</blockquote>' +
-          '<figcaption class="muted" style="font-size:.87rem">' + esc(b.name || 'Teilnehmer:in') +
+        return '<figure class="card"><div style="color:var(--accent);font-size:var(--fs-lead);letter-spacing:.08em">' + stars + '</div>' +
+          '<blockquote style="margin:12px 0 14px;font-size:var(--fs-base);color:var(--ink-2)">' + esc(b.text || '') + '</blockquote>' +
+          '<figcaption class="muted" style="font-size:var(--fs-text)">' + esc(b.name || 'Teilnehmer:in') +
           (b.ort ? ' · ' + esc(b.ort) : '') + '</figcaption></figure>';
       }).join('');
     }).catch(function () { var s = el.closest('section'); if (s) s.remove(); });

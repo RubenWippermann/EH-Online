@@ -17,10 +17,10 @@
       var st = document.createElement('div');
       st.setAttribute('role', 'img');
       st.setAttribute('aria-label', Math.max(1, Math.min(5, +b.sterne || 5)) + ' von 5 Sternen');
-      st.style.cssText = 'color:var(--brand);font-size:1.05rem;letter-spacing:.08em';
+      st.style.cssText = 'color:var(--brand);font-size:var(--fs-lead);letter-spacing:.08em';
       st.textContent = '★★★★★'.slice(0, Math.max(1, Math.min(5, +b.sterne || 5)));
       var q = document.createElement('blockquote');
-      q.style.cssText = 'margin:12px 0 14px;font-size:1rem;color:var(--ink-2)';
+      q.style.cssText = 'margin:12px 0 14px;font-size:var(--fs-base);color:var(--ink-2)';
       q.textContent = String(b.text).length > 400 ? String(b.text).slice(0, 397).replace(/\s+\S*$/, '') + ' …' : String(b.text);
       var cap = document.createElement('figcaption'); cap.className = 'muted'; cap.style.fontSize = '.87rem';
       cap.textContent = (b.name && String(b.name).trim()) || 'Teilnehmer:in';
