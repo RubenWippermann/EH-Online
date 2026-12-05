@@ -29,3 +29,7 @@ dt{font-size:.875rem!important}
 .foot-widerruf>span a{display:flex!important;align-items:center;min-height:44px;margin:0!important;padding:0 .9rem!important}
 button,input,select,textarea{font-family:inherit}
 main a{overflow-wrap:anywhere}
+/* Z20 05.12.: KI-Hinweise schlank (eine kleine Zeile, kein Rahmen); Wortlaut unveraendert */
+.wissen-hinweis{margin:10px 0 0!important;padding:0!important;border:0!important;border-radius:0!important;font-size:.75rem!important;line-height:1.45;color:var(--muted)!important}
+.wissen-hinweis b{font-weight:600}
+.sources>p.muted{font-size:.75rem!important;line-height:1.45}
