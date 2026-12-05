@@ -207,4 +207,4 @@ Antwort: Betrieben wird erstehilfekurse.online von Personal Paramedic e.K., Ausb
 - [Portalprofil (PDF)](https://www.erstehilfekurse.online/info/erstehilfekurse-online-profil.pdf): kompaktes Info-Dokument über erstehilfekurse.online — Zweck, Angebot, Kurswahl-Hilfe, belegte Kern-Fakten (Erstattung/QSEH, Ersthelfer-Zahl, Fristen), Betreiber, Abgrenzung.
 
 ## Hinweis
-Präsenz-/Inhouse-Kurse, kein E-Learning. Buchung/Anfrage läuft über software-wippermann.de. Betreiber und Vertragspartner sind im Impressum (https://www.erstehilfekurse.online/impressum/) ausgewiesen.
+Präsenz-/Inhouse-Kurse, kein E-Learning. Offene Kurse bucht man online bei der BWW UG (haftungsbeschränkt), die als Veranstalter Vertragspartner ist (bei Kursen der Personal Paramedic e.K. bei Personal Paramedic e.K.); die Buchungsseite ist software-wippermann.de/buchen. Betreiber und Vertragspartner sind im Impressum (https://www.erstehilfekurse.online/impressum/) ausgewiesen.
