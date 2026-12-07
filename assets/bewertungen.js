@@ -23,7 +23,7 @@
     function mehr() {
     var frag = document.createDocumentFragment();
     list.slice(gezeigt, gezeigt + JE_KLICK).forEach(function (b) {
-      var fig = document.createElement('figure'); fig.className = 'card';
+      var fig = document.createElement('figure'); fig.className = 'card'; fig.style.margin = '0';
       var st = document.createElement('div');
       st.setAttribute('role', 'img');
       st.setAttribute('aria-label', Math.max(1, Math.min(5, +b.sterne || 5)) + ' von 5 Sternen');
@@ -40,7 +40,7 @@
     root.classList.add('in');
     gezeigt = Math.min(gezeigt + JE_KLICK, list.length);
     zaehler.textContent = gezeigt + ' von ' + list.length + ' veröffentlichten Bewertungen (Kommentare ab 4 Sternen, mit Zustimmung)';
-    knopf.hidden = gezeigt >= list.length;
+    knopf.style.display = gezeigt >= list.length ? 'none' : '';
     }
     knopf.type = 'button'; knopf.className = 'btn ghost'; knopf.textContent = 'Weitere Bewertungen anzeigen';
     knopf.addEventListener('click', mehr);
