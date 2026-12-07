@@ -17,7 +17,8 @@
   }
 
   function show(alle, gesamt) {
-    var list = (alle || []).filter(function (b) { return b && b.text; });
+    /* Jurist 302 (07.12.): nur Eintraege mit belegter Zustimmung (Feld zustimmung der API); fehlt es, bleibt der Block ausgeblendet. */
+    var list = (alle || []).filter(function (b) { return b && b.text && b.zustimmung === true; });
     if (!list.length) return;
     var gezeigt = 0, knopf = document.createElement('button'), zaehler = zeile('');
     function mehr() {
@@ -39,7 +40,7 @@
     root.appendChild(frag);
     root.classList.add('in');
     gezeigt = Math.min(gezeigt + JE_KLICK, list.length);
-    zaehler.textContent = gezeigt + ' von ' + list.length + ' veröffentlichten Bewertungen (Kommentare ab 4 Sternen, mit Zustimmung)';
+    zaehler.textContent = gezeigt + ' von ' + list.length + ' veröffentlichten Bewertungen (ab 4 Sternen)';
     knopf.style.display = gezeigt >= list.length ? 'none' : '';
     }
     knopf.type = 'button'; knopf.className = 'btn ghost'; knopf.textContent = 'Weitere Bewertungen anzeigen';
@@ -47,7 +48,6 @@
     var unten = document.createElement('div'); unten.style.textAlign = 'center';
     unten.appendChild(zaehler);
     knopf.style.marginTop = '12px'; unten.appendChild(knopf);
-    unten.appendChild(zeile('Bewertungen von Teilnehmenden der Kurse der Personal Paramedic e.K.'));
     if (ZEIGE_DURCHSCHNITT && gesamt && gesamt.anzahl >= 5 && gesamt.durchschnitt >= 1 && gesamt.durchschnitt <= 5) {
       var stand = String(gesamt.stand || '').split('-').reverse().join('.');
       unten.appendChild(zeile(String(gesamt.durchschnitt.toFixed(1)).replace('.', ',') + ' von 5 Sternen, Durchschnitt aus ' + gesamt.anzahl +
