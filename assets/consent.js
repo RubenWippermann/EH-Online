@@ -67,6 +67,39 @@
     }
   }
 
+  /* Zweiter Anzeigenplatz am Seitenende (Ruben 07.12.2026: mehr Werbung auf Unterseiten).
+     Nur Unterseiten mit genau einem Platz und genug Text; gleicher Anzeigenblock wie oben. */
+  function zweiterPlatz() {
+    if (location.pathname === '/' || location.pathname === '/index.html') return;
+    var main = document.querySelector('main');
+    var alle = document.querySelectorAll('[data-ad-consent]');
+    if (!main || alle.length !== 1 || main.textContent.length < 3000) return;
+    var alt = alle[0].querySelector('ins.adsbygoogle');
+    if (!alt) return;
+    var section = document.createElement('section');
+    section.className = 'section';
+    var wrap = document.createElement('div');
+    wrap.className = 'wrap';
+    var box = document.createElement('div');
+    box.className = 'ad-net';
+    box.setAttribute('data-ad-consent', '');
+    var label = document.createElement('span');
+    label.className = 'ad-label';
+    label.textContent = 'Anzeige';
+    var ins = document.createElement('ins');
+    ins.className = 'adsbygoogle';
+    ins.style.display = 'block';
+    ['data-ad-client', 'data-ad-slot', 'data-ad-format', 'data-full-width-responsive'].forEach(function (a) {
+      if (alt.hasAttribute(a)) ins.setAttribute(a, alt.getAttribute(a));
+    });
+    box.appendChild(label);
+    box.appendChild(ins);
+    wrap.appendChild(box);
+    section.appendChild(wrap);
+    main.appendChild(section);
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
+  }
+
   /* Marketing freischalten. AdSense ist seit 31.08. anwaltlich freigegeben (AD_NETWORK_AKTIV) —
      das SDK-Skript wird deshalb hier NACH Opt-in nachgeladen, nie vorher, nie fest im <head>.
      Client-ID kommt aus dem bereits vorhandenen data-ad-client der Anzeigenplätze (network_ad_slot
@@ -74,6 +107,7 @@
      Publisher-ID mal ändert. Fund 01.09.: das SDK-Skript fehlte komplett, <ins>-Boxen standen
      leer/inert im HTML, obwohl AD_NETWORK_AKTIV=True war. */
   function enableMarketing() {
+    zweiterPlatz();
     document.documentElement.setAttribute('data-consent', 'marketing');
     var slots = document.querySelectorAll('[data-ad-consent]');
     Array.prototype.forEach.call(slots, function (el) {
