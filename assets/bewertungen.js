@@ -7,12 +7,22 @@
   if (!root) return;
   var ORG = 'personal-paramedic', API = 'https://software-wippermann.de';
   var section = root.closest('section') || root;
+  /* T-604 / Jurist 168: Durchschnitt (PePa-Wert) bleibt AUS, bis Hinweistext und Zahl geprueft sind. */
+  var ZEIGE_DURCHSCHNITT = false, JE_KLICK = 6;
 
-  function show(list) {
-    if (!list || !list.length) return;
+  function zeile(text, css) {
+    var p = document.createElement('p'); p.className = 'muted'; p.textContent = text;
+    p.style.cssText = 'text-align:center;margin:16px 0 0' + (css || '');
+    return p;
+  }
+
+  function show(alle, gesamt) {
+    var list = (alle || []).filter(function (b) { return b && b.text; });
+    if (!list.length) return;
+    var gezeigt = 0, knopf = document.createElement('button'), zaehler = zeile('');
+    function mehr() {
     var frag = document.createDocumentFragment();
-    list.slice(0, 6).forEach(function (b) {
-      if (!b || !b.text) return;
+    list.slice(gezeigt, gezeigt + JE_KLICK).forEach(function (b) {
       var fig = document.createElement('figure'); fig.className = 'card';
       var st = document.createElement('div');
       st.setAttribute('role', 'img');
@@ -26,8 +36,26 @@
       cap.textContent = (b.name && String(b.name).trim()) || 'Teilnehmer:in';
       fig.appendChild(st); fig.appendChild(q); fig.appendChild(cap); frag.appendChild(fig);
     });
-    if (!frag.childNodes.length) return;
     root.appendChild(frag);
+    root.classList.add('in');
+    gezeigt = Math.min(gezeigt + JE_KLICK, list.length);
+    zaehler.textContent = gezeigt + ' von ' + list.length + ' veröffentlichten Bewertungen (Kommentare ab 4 Sternen, mit Zustimmung)';
+    knopf.hidden = gezeigt >= list.length;
+    }
+    knopf.type = 'button'; knopf.className = 'btn ghost'; knopf.textContent = 'Weitere Bewertungen anzeigen';
+    knopf.addEventListener('click', mehr);
+    var unten = document.createElement('div'); unten.style.textAlign = 'center';
+    unten.appendChild(zaehler);
+    knopf.style.marginTop = '12px'; unten.appendChild(knopf);
+    unten.appendChild(zeile('Bewertungen von Teilnehmenden der Kurse der Personal Paramedic e.K.'));
+    if (ZEIGE_DURCHSCHNITT && gesamt && gesamt.anzahl >= 5 && gesamt.durchschnitt >= 1 && gesamt.durchschnitt <= 5) {
+      var stand = String(gesamt.stand || '').split('-').reverse().join('.');
+      unten.appendChild(zeile(String(gesamt.durchschnitt.toFixed(1)).replace('.', ',') + ' von 5 Sternen, Durchschnitt aus ' + gesamt.anzahl +
+        ' Bewertungen (alle eingegangenen Bewertungen, Stand ' + stand + ')', ';font-weight:700'));
+      unten.appendChild(zeile('Einzelne Kommentare werden nur ab 4 Sternen und mit Zustimmung der Teilnehmenden veröffentlicht; der Durchschnitt umfasst alle Bewertungen.'));
+    }
+    mehr();
+    root.parentNode.appendChild(unten);
     section.hidden = false;
   }
 
@@ -36,8 +64,7 @@
   fetch(API + '/api/bewertungen?org=' + encodeURIComponent(ORG), ctl ? { signal: ctl.signal } : {})
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
-      var l = (d && d.bewertungen) || [];
-      show(l);
+      show(d && d.bewertungen, d && d.bewertung_gesamt);
     })
     .catch(function () {})
     .then(function () { clearTimeout(timer); });
