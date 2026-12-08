@@ -52,6 +52,7 @@
       var stand = String(gesamt.stand || '').split('-').reverse().join('.');
       unten.appendChild(zeile(String(gesamt.durchschnitt.toFixed(1)).replace('.', ',') + ' von 5 Sternen, Durchschnitt aus ' + gesamt.anzahl +
         ' Bewertungen (alle eingegangenen Bewertungen, Stand ' + stand + ')', ';font-weight:700'));
+      unten.appendChild(zeile('Bewertungen von Teilnehmenden der Kurse der Personal Paramedic e.K.'));
       unten.appendChild(zeile('Einzelne Kommentare werden nur ab 4 Sternen und mit Zustimmung der Teilnehmenden veröffentlicht; der Durchschnitt umfasst alle Bewertungen.'));
     }
     mehr();
