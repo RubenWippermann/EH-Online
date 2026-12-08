@@ -168,7 +168,7 @@
             var tage = Math.round((faellig - heute) / 864e5);
             var status, cls;
             if (tage < 0) {
-                status = "Überfällig seit " + Math.abs(tage) + " Tagen — die Frist ist abgelaufen. " + "Nach Auskunft des DGUV-Fachbereichs Erste Hilfe kann die Person zunächst weiter als Ersthelfer:in eingesetzt werden; die Fortbildung ist zum nächstmöglichen Zeitpunkt nachzuholen (im Zweifel lässt sich auch die Ausbildung buchen).";
+                status = "Überfällig seit " + Math.abs(tage) + " Tagen — die Frist ist abgelaufen. " + "Nach Überschreiten der Zweijahresfrist wird nach der DGUV Regel 100-001 (Ziff. 4.8.3) in der Regel eine erneute Teilnahme an einer Erste-Hilfe-Ausbildung notwendig. Ob in deinem Fall eine Fortbildung genügt, klärst du vorab mit deinem Unfallversicherungsträger oder der zuständigen Stelle; wir beraten dich gern bei der Kurswahl.";
                 cls = "err";
             } else if (tage <= 90) {
                 status = "Bald fällig — in " + tage + " Tagen. Jetzt einen Fortbildungstermin sichern.";
