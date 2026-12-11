@@ -33,3 +33,6 @@ main a{overflow-wrap:anywhere}
 .wissen-hinweis{margin:10px 0 0!important;padding:0!important;border:0!important;border-radius:0!important;font-size:.75rem!important;line-height:1.45;color:var(--muted)!important}
 .wissen-hinweis b{font-weight:600}
 .sources>p.muted{font-size:.75rem!important;line-height:1.45}
+
+/* dezente Bewegung (Ruben 11.12.), nur ohne reduced-motion */
+@media(prefers-reduced-motion:no-preference){.btn{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}.btn:active{transform:scale(.97)}@media(hover:hover){.btn:hover{transform:translateY(-2px)}}details[open]>:not(summary){animation:wm-auf .28s ease both}@keyframes wm-auf{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}}
