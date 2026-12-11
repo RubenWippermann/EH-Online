@@ -75,3 +75,7 @@ body:before{content:"";position:fixed;inset:0 0 auto 0;height:3px;background:var
 .card.hoverable img,.illu img{transition:transform .6s var(--ease)}
 .card.hoverable:hover img,.illu:hover img{transform:scale(1.035)}
 }}
+/* 11.12. Illustrationen auf abgesetzter Karte statt mittendrin im Schwarz */
+.illu-band .illu{box-sizing:border-box;padding:clamp(14px,3.5vw,36px);background:linear-gradient(160deg,#f6f1ff,#e8ddff);border:1px solid #d9cbfa;border-radius:clamp(18px,2.4vw,28px)}
+:root[data-theme=dark] .illu-band .illu{background:linear-gradient(160deg,#241a3d,#1a1330);border-color:#3b2c63}
+@media(prefers-color-scheme:dark){:root:not([data-theme]) .illu-band .illu{background:linear-gradient(160deg,#241a3d,#1a1330);border-color:#3b2c63}}
