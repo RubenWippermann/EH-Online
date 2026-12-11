@@ -2,7 +2,7 @@
 
 > Info- und Vergleichsportal rund um Erste-Hilfe-Kurse: welcher Kurs für welchen Anlass, wer zahlt, wie oft auffrischen — plus direkte Buchung freier Termine. Betrieben von Personal Paramedic e.K..
 
-Stand: 2. Dez. 2026 (letzte inhaltliche Änderung)
+Stand: 11. Dez. 2026 (letzte inhaltliche Änderung)
 
 Ausführliche Fassung mit allen Kursen im Detail: https://www.erstehilfekurse.online/llms-full.txt
 
@@ -38,6 +38,7 @@ Ausgewählte Wissensartikel mit Quellenangabe (DRK, gesund.bund.de, IQWiG u. a.)
 ## Ratgeber
 - [Welcher Erste-Hilfe-Kurs zählt wofür — und welcher ist nur ein Zusatz?](https://www.erstehilfekurse.online/ratgeber/welcher-kurs-zaehlt-wofuer/): Führerschein, Betrieb, Kita, privat: Nicht jeder Kurs gilt als Nachweis für betriebliche Ersthelfer. Was zählt und was nur ergänzt, mit Fundstellen.
 - [Erste-Hilfe-Kurs für den Führerschein: Was gilt 2026?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-fuehrerschein/): Ein Kurs, alle Klassen, Nachweis beim Führerschein-Antrag unbefristet (§ 76 Nr. 11a FeV) — die wichtigsten Fragen rund um den Erste-Hilfe-Nachweis für die Fahrerlaubnis.
+- [Brandschutzhelfer: Wie viele braucht ein Betrieb, wie oft wird aufgefrischt?](https://www.erstehilfekurse.online/ratgeber/brandschutzhelfer-anzahl-auffrischung/): In der Regel 5 % der Beschäftigten (ASR A2.2 Nr. 7.3), Zahl nach Gefährdungsbeurteilung; Wiederholung in der Praxis alle 2 bis 5 Jahre.
 - [Betriebliche Ersthelfer: Wie viele braucht ein Betrieb?](https://www.erstehilfekurse.online/ratgeber/betriebliche-ersthelfer/): Die Richtwerte aus der DGUV Vorschrift 1 — und warum „Pflicht“ und „Prozentwert“ nicht dasselbe sind.
 - [Wann muss ich meinen Erste-Hilfe-Kurs auffrischen?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-auffrischung/): Führerschein, Betrieb, Lehrkraft — die Fristen unterscheiden sich. Ein Überblick plus Auffrischungs-Rechner.
 - [Erste Hilfe in Kita und Schule: Welcher Kurs ist der richtige?](https://www.erstehilfekurse.online/ratgeber/erste-hilfe-kita-schule/): Warum für pädagogische Fachkräfte ein eigener Kurs sinnvoll ist — und wer ihn bezahlt.
