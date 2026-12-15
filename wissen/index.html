@@ -116,7 +116,7 @@ var activeKat='';var data=null;var loading=false;
 function load(cb){
 if(data){cb();return;}
 if(loading)return;loading=true;
-fetch('/wissen/suche.json').then(function(r){return r.json();}).then(function(d){data=d;loading=false;cb();}).catch(function(){loading=false;if(live)live.textContent='Suche konnte nicht geladen werden.';});
+fetch('/wissen/suche.json').then(function(r){return r.json();}).then(function(d){data=d;loading=false;cb();}).catch(function(){loading=false;var m='Suche konnte nicht geladen werden.';if(live)live.textContent=m;empty.textContent=m;empty.hidden=false;});
 }
 function card(x){
 var a=document.createElement('a');a.className='card hoverable';a.href=x[0];
@@ -178,7 +178,7 @@ apply();
     <a href="/vergleich/">Kurse im Vergleich</a>
   </div></div>
   <div><h2 class="foot-h">Ratgeber</h2><div class="foot-col">
-    <a href="/ratgeber/welcher-kurs-zaehlt-wofuer/">Welcher Erste-Hilfe-Kurs zählt wofür — und welcher ist nur ein Zusatz?</a><a href="/ratgeber/erste-hilfe-fuehrerschein/">Erste-Hilfe-Kurs für den Führerschein</a><a href="/ratgeber/betriebliche-ersthelfer/">Betriebliche Ersthelfer</a><a href="/ratgeber/erste-hilfe-auffrischung/">Wann muss ich meinen Erste-Hilfe-Kurs auffrischen?</a><a href="/ratgeber/erste-hilfe-kita-schule/">Erste Hilfe in Kita und Schule</a>
+    <a href="/ratgeber/welcher-kurs-zaehlt-wofuer/">Welcher Erste-Hilfe-Kurs zählt wofür — und welcher ist nur ein Zusatz?</a><a href="/ratgeber/erste-hilfe-fuehrerschein/">Erste-Hilfe-Kurs für den Führerschein</a><a href="/ratgeber/betriebliche-ersthelfer/">Betriebliche Ersthelfer</a><a href="/ratgeber/erste-hilfe-auffrischung/">Wann muss ich meinen Erste-Hilfe-Kurs auffrischen?</a><a href="/ratgeber/erste-hilfe-kita-betreuung/">Erste Hilfe in Kita und Hort</a>
     <a href="/kosten/">Kosten &amp; Abrechnung</a>
   </div></div>
   <div><h2 class="foot-h">Wissen</h2><div class="foot-col">
