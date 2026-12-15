@@ -112,7 +112,7 @@ var groups=document.querySelectorAll('[data-kat-group]');
 var results=document.querySelector('[data-wissen-results]');
 var empty=document.querySelector('[data-wissen-empty]');
 var live=document.querySelector('[data-wissen-live]');
-var activeKat='';var data=null;var loading=false;
+var activeKat='';var data=null;var loading=false;var emptyText=empty.textContent;
 function load(cb){
 if(data){cb();return;}
 if(loading)return;loading=true;
@@ -134,7 +134,7 @@ groups.forEach(function(g){g.hidden=false;});
 empty.hidden=true;if(live)live.textContent='';return;
 }
 load(function(){
-var n=0;results.textContent='';
+empty.textContent=emptyText;var n=0;results.textContent='';
 data.forEach(function(x){
 if(activeKat&&x[1]!==activeKat)return;
 if(q&&(x[0].split('/')[2]+' '+x[2]+' '+x[3]).toLowerCase().indexOf(q)===-1)return;
