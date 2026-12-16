@@ -1,4 +1,4 @@
-/* Video-Schleifen (KI-generiert): laden erst im Sichtfeld, pausieren ausserhalb. Nicht bei
+/* Video-Schleifen: laden erst im Sichtfeld, pausieren ausserhalb. Nicht bei
    prefers-reduced-motion, saveData oder 2g; dann bleibt das Standbild. Stumm, mit Pause-Knopf. */
 (function () {
   var boxes = document.querySelectorAll(".hero-media");
