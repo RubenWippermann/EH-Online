@@ -87,3 +87,9 @@ main p a:not([class]),.muted a:not([class]){text-decoration:underline;text-under
 .note a{text-decoration:underline}
 
 .foot-widerruf>summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+
+/* Layout 16.12.: Abschnittsabstand enger, leere Anzeigen-Abschnitte ohne Einwilligung schließen, Tippflächen */
+:root{--sec-pad:clamp(44px,6vw,88px)}
+.section:has(>.wrap>.ad-net[data-ad-consent]:not(.consented):only-child),.section:has(>.wrap>.ad-net.ad-empty:only-child){display:none}
+:where(main) summary{min-height:44px;padding-block:10px;box-sizing:border-box}
+@media(max-width:480px){.ratgeber-cta-sec{padding-block:11px}}
