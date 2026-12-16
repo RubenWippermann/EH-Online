@@ -55,8 +55,8 @@ main a{overflow-wrap:anywhere}
 .stage.hero-media,.illu-band .illu{animation:ehBuehne linear both;animation-timeline:view();animation-range:entry 0% cover 32%}
 @keyframes ehBuehne{from{transform:scale(.94)}to{transform:none}}}}
 
-.stage.hero-media{display:block;position:relative;aspect-ratio:16/9;overflow:hidden}
-.stage.hero-media img,.stage.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage.hero-media{display:block;position:relative;aspect-ratio:4/3;max-width:min(760px,100%);overflow:hidden;border-radius:var(--r)}
+.stage.hero-media img,.stage.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .stage .hero-media-label{position:absolute;right:8px;bottom:8px;padding:2px 8px;border-radius:var(--r-xs);background:#000000ad;color:#fff;font-size:var(--fs-klein);font-weight:600;line-height:1.5}
 .stage .hero-media-pause{position:absolute;left:8px;bottom:8px;width:44px;height:44px;border:0;border-radius:50%;background:#000000ad;color:#fff;cursor:pointer;padding:0}
 .stage .hero-media-pause:before{content:"";position:absolute;left:16px;top:15px;width:4px;height:14px;background:currentColor;box-shadow:7px 0 0 currentColor}
