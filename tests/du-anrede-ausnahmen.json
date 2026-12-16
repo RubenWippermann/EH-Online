@@ -776,8 +776,5 @@
   "Sie äußert sich vor",
   "Sie übernimmt die Lehrgangsgebühren"
  ],
- "altlasten": [
-  "Ihr Unfallversicherungsträger InhouseKurs vor"
- ],
- "altlasten_hinweis": "Echte Anrede-Reste im gebauten HTML, Text nicht geändert (T-1666): Startseite „Über Kostenübernahme entscheidet Ihr Unfallversicherungsträger“. Nach der Korrektur hier streichen."
+ "altlasten": []
 }
