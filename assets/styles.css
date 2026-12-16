@@ -83,3 +83,5 @@ body:before{content:"";position:fixed;inset:0 0 auto 0;height:3px;background:var
 :root[data-theme=dark] .cc-actions .btn.ghost,:root[data-theme=dark] .cc-actions .btn.primary{color:var(--brand)!important;border-color:var(--brand)!important}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cc-actions .btn.ghost,:root:not([data-theme=light]) .cc-actions .btn.primary{color:var(--brand)!important;border-color:var(--brand)!important}}
 main p a:not([class]),.muted a:not([class]){text-decoration:underline;text-underline-offset:2px}
+
+.note a{text-decoration:underline}
