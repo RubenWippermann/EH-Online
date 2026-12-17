@@ -102,3 +102,5 @@ main p a:not([class]),.muted a:not([class]){text-decoration:underline;text-under
 .loop-video-pause[data-state=pause]:before{left:17px;top:15px;width:0;height:0;background:none;box-shadow:none;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}
 .loop-video-pause:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media(max-width:359px){.nav{padding-inline:12px;gap:10px}}
+
+@media(max-width:760px){.crumbs a{min-width:44px;justify-content:center}}
