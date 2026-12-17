@@ -104,3 +104,7 @@ main p a:not([class]),.muted a:not([class]){text-decoration:underline;text-under
 @media(max-width:359px){.nav{padding-inline:12px;gap:10px}}
 
 @media(max-width:760px){.crumbs a{min-width:44px;justify-content:center}}
+
+/* a11y 18.12.: Tippflaeche >=44 px per Padding mit gleichem negativem Gegenrand (Textposition unveraendert) */
+.crumbs a{padding-inline:6px;margin-inline:-6px}
+.faq-body p a[href="/impressum/"],.faq-body p a[href="/kosten/"],.faq-body p a[href="/ersthelfer-rechner/"],.cc-text a,.prose a[href^="tel:"]{display:inline-block;padding-block:11px;margin-block:-11px;vertical-align:baseline}
