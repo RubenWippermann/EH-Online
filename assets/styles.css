@@ -109,3 +109,6 @@ main p a:not([class]),.muted a:not([class]){text-decoration:underline;text-under
 @media(min-width:761px){.crumbs a{padding-inline:6px;margin-inline:-6px}}
 .faq-body p a[href="/impressum/"],.faq-body p a[href="/kosten/"],.faq-body p a[href="/ersthelfer-rechner/"],.prose a[href^="tel:"]{display:inline-block;padding-block:11px;margin-block:-11px;vertical-align:baseline}
 .cc-text a{display:inline-block;padding-block:11px;margin-block:-11px;vertical-align:top;line-height:inherit}
+
+/* T-1683: Cookie-Banner mobil kompakter (weniger Verdeckung beim Laden); Schaltflaechen bleiben >= 44 px und gleichwertig */
+@media(max-width:480px){.cc-banner{padding:10px 12px}.cc-inner{gap:8px}.cc-text b{font-size:.92rem;margin-bottom:0}.cc-text p{font-size:.78rem;line-height:1.35}.cc-actions{gap:8px}.cc-actions .btn{min-height:44px;padding:6px 8px;font-size:.85rem;line-height:1.15}}
