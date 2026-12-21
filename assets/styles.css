@@ -116,4 +116,4 @@ main p a:not([class]),.muted a:not([class]){text-decoration:underline;text-under
 /* Layout 20.12. (eho-dud): Tippflaechen >= 44 px fuer Text- und Chip-Links, Kartenrand auch hell */
 .prose a,.mehr a,.medizin-hinweis a,.muted a,.faq-body a{display:inline-block;max-width:100%;padding-block:13px;margin-block:-13px;vertical-align:top}
 .cc-text a{padding-block:14px;margin-block:-14px}
-.card.kurs-card{border:1px solid var(--line)}
+.card.kurs-card{border:1px solid var(--line)}.kurs-naehe-tel{margin:12px 0 0;font-size:var(--fs-text)}.kurs-naehe-tel a{display:inline-block;padding-block:13px;font-weight:600;color:var(--brand-lo)}
