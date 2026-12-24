@@ -11,8 +11,8 @@ const ent = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"');
 const SEITEN = {
   'index.html': 'Erste-Hilfe-Kurs finden: Führerschein, Betrieb, Auffrischung',
   'kosten/index.html': 'Erste-Hilfe-Kurs Kosten: Zahlt die Berufsgenossenschaft?',
-  'kurse/erste-hilfe-bildungseinrichtungen/index.html': 'Erste Hilfe Kita, Schule, Hort: Kurs mit 9 UE, 50 € p. P.',
-  'inhouse/index.html': 'Inhouse-Erste-Hilfe-Kurs für Firmen, Kitas, Vereine anfragen',
+  'kurse/erste-hilfe-bildungseinrichtungen/index.html': 'Erste-Hilfe-Fortbildung Kita, Schule, Hort: 9 UE, 50 €',
+  'inhouse/index.html': 'Erste-Hilfe-Kurs inhouse für Firmen, Kitas, Vereine anfragen',
 };
 const meta = (h, attr, name) => {
   const m = h.match(new RegExp(`<meta ${attr}="${name}" content="([^"]*)"`));
