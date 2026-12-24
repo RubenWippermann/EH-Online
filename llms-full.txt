@@ -2,7 +2,7 @@
 
 > Info- und Vergleichsportal rund um Erste-Hilfe-Kurse (Betreiber: Personal Paramedic e.K.). Dies ist die lange Fassung von https://www.erstehilfekurse.online/llms.txt: Kernfakten, jeder Kurs mit Zielgruppe, Inhalten und häufigen Fragen, danach Ratgeber und Werkzeuge.
 
-Stand: 2. Dez. 2026 (letzte inhaltliche Änderung)
+Stand: 24. Dez. 2026 (letzte inhaltliche Änderung)
 
 ## Kernfakten
 - Erste-Hilfe-Ausbildung (Grundkurs): 9 Unterrichtseinheiten an einem Tag; für den Führerschein Pflicht (§ 19 FeV); das Gesetz nennt keine Ablauffrist, die Fahrerlaubnisbehörde vorher fragen.
@@ -61,7 +61,7 @@ Antwort: Nein. Dafür braucht ihr die Erste-Hilfe-Ausbildung (9 UE). Dieser Kurs
 
 ### Brandschutzhelfer
 Seite: https://www.erstehilfekurse.online/kurse/brandschutzhelfer/
-Betrieblicher Pflichtbaustein — Theorie plus Löschübung. Dauer: 4 UE (Theorie & Praxis). Gültig: Empfehlung: 3–5 Jahre. Kosten: 50 € p. P. (Endpreis) (Betrieb).
+Betrieblicher Pflichtbaustein — Theorie plus Löschübung. Dauer: 4 UE (Theorie & Praxis). Gültig: Empfehlung: 2 bis 5 Jahre. Kosten: 50 € p. P. (Endpreis) (Betrieb).
 Für wen: Betriebe jeder Größe; Pflegeeinrichtungen, Kitas, Schulen, Praxen; Neu benannte Brandschutzhelfer:innen.
 Inhalte: Grundzüge des vorbeugenden Brandschutzes; Brandklassen und passende Löschmittel; Verhalten im Brandfall, Alarmierung, Räumung; Praktische Löschübung mit dem Feuerlöscher.
 Frage: Wie viele Brandschutzhelfer brauchen wir?
