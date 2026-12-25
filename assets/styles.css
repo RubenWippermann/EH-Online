@@ -333,3 +333,5 @@ details.mehr{margin:.25em 0 1em}details.mehr>summary{cursor:pointer;font-weight:
 @media(forced-colors:active){.v .chk input{appearance:auto;-webkit-appearance:auto}}
 /* Ohne Skript gibt es kein data-theme: dann bleibt die Seite vollständig hell statt halb dunkel */
 @media(prefers-color-scheme:dark){:root:not([data-theme]) body:is(.v,.start){background:#fff;color:#141019}}
+/* Abstand zum Fuß gehört dem Fuß: der letzte Abschnitt ist oft der zugeklappte Anzeigenplatz */
+.v main>.section:last-of-type{padding-bottom:0}.v .site-footer{margin-top:clamp(64px,8vw,102px)}
