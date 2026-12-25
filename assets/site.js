@@ -198,10 +198,10 @@
 ;(function(){/* Keine Textwände (Ruben 11.12.): lange Absatzfolgen klappen unter „Mehr Infos“ ein; Text bleibt im HTML. */
 function los(){var m=document.querySelector("main")||document.body;
 if(/(agb|datenschutz|impressum|widerruf|barriere)/i.test(location.pathname)||m.__mehr)return;m.__mehr=1;
-var st=document.createElement("style");st.textContent="details.mehr{margin:.25em 0 1em;text-align:inherit}details.mehr>summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;gap:.4em;text-decoration:underline;text-underline-offset:3px}";document.head.appendChild(st);
 function passt(e){return e&&/^(P|UL|OL|H3|H4|TABLE|BLOCKQUOTE)$/.test(e.tagName)&&!e.querySelector("input,button,select,textarea,img,[data-termine]")&&!/(^| )(btn|knopf|stand|status|btn-row)/.test(e.className)}
 function w(e){return e.textContent.trim().split(/\s+/).length}
-m.querySelectorAll("h2").forEach(function(h){if(h.closest("details,form,nav,footer,aside,[role=dialog]"))return;
+/* Unterseiten (body.v) haben die Klappen schon im HTML (build/auftritt.py), dort springt nichts mehr nach. */
+if(!document.body.classList.contains("v"))m.querySelectorAll("h2").forEach(function(h){if(h.closest("details,form,nav,footer,aside,[role=dialog]"))return;
 var r=[],e=h.nextElementSibling;while(passt(e)){r.push(e);e=e.nextElementSibling}
 /* T-1934: unter der Überschrift bleibt immer der erste Inhalt sichtbar (Zwischenüberschriften und kurze Einleitungen zählen nicht allein); nur Listen über 120 Wörter klappen ganz ein und sagen, was dahinter steckt. */
 var start=0,sicht=0;while(start<r.length&&(sicht<15||/^H/.test(r[start-1].tagName))){if(!/^H/.test(r[start].tagName))sicht+=w(r[start]);start++}
