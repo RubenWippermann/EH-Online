@@ -335,3 +335,15 @@ details.mehr{margin:.25em 0 1em}details.mehr>summary{cursor:pointer;font-weight:
 @media(prefers-color-scheme:dark){:root:not([data-theme]) body:is(.v,.start){background:#fff;color:#141019}}
 /* Abstand zum Fuß gehört dem Fuß: der letzte Abschnitt ist oft der zugeklappte Anzeigenplatz */
 .v main>.section:last-of-type{padding-bottom:0}.v .site-footer{margin-top:clamp(64px,8vw,102px)}
+
+/* Feinschliff T-1980: Terminzeilen mobil, Menü wie Startseite, untere Leiste schmal, lange Überschriften, Klappenzeichen, Notruf-Kasten */
+.v .termin-date small{white-space:nowrap}.v .termin-date b{text-wrap:balance}
+@media(min-width:1041px){.v .nav-links a{font-size:16px}}
+.v .sticky-cta a{display:flex;align-items:center;justify-content:center}
+@media(max-width:359px){.v .sticky-cta{padding-inline:10px;gap:8px}.v .sticky-cta a{padding-inline:2px;font-size:15px;white-space:nowrap}}
+.v main .steps+h3,.v main ol+h3{margin-top:40px}
+.v main h1.l{max-width:30ch}.v main h1.lang{font-size:clamp(22px,2.6vw,34px);max-width:36ch}
+@media(max-width:640px){.v main h1.l{font-size:25px}.v main h1.lang{font-size:22px}}@media(max-width:359px){.v main h1.l{font-size:22px}.v main h1.lang{font-size:20px}}
+.v details.mehr>summary:after,.v #ueber-uns-block summary:after{content:"";display:inline-block;flex:none;width:8px;height:8px;margin:-4px 0 0 6px;border-right:2.3px solid var(--akz);border-bottom:2.3px solid var(--akz);transform:rotate(45deg)}
+.v details.mehr[open]>summary:after,.v #ueber-uns-block details[open]>summary:after{transform:rotate(-135deg);margin-top:4px}
+.v .note.warn>b:first-child{display:inline}
