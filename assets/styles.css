@@ -347,3 +347,8 @@ details.mehr{margin:.25em 0 1em}details.mehr>summary{cursor:pointer;font-weight:
 .v details.mehr>summary:after,.v #ueber-uns-block summary:after{content:"";display:inline-block;flex:none;width:8px;height:8px;margin:-4px 0 0 6px;border-right:2.3px solid var(--akz);border-bottom:2.3px solid var(--akz);transform:rotate(45deg)}
 .v details.mehr[open]>summary:after,.v #ueber-uns-block details[open]>summary:after{transform:rotate(-135deg);margin-top:4px}
 .v .note.warn>b:first-child{display:inline}
+/* T-1980/T-1987: Datum mobil in einer Zeile, Preis darunter; lange Überschrift im Artikel höchstens drei Zeilen; Shop-Hinweis hält seinen Platz frei, bis das Skript ihn zeigt */
+@media(max-width:720px){.v .termin-date{grid-column:1/-1}.v .termin-date b{white-space:nowrap}.v .termin-info{grid-row:2}.v .termin-meta{grid-column:1/-1;grid-row:3;flex-direction:row;align-items:baseline;justify-content:space-between;gap:4px 16px;flex-wrap:wrap}.v .termin-cta{grid-row:4}}
+.v-artikel .page-hero:not(.bild) h1.lang{max-width:32ch}
+@media(scripting:enabled){.v #shop-schranke[hidden]:has(~#pepa-shop:not([style])){display:block!important;visibility:hidden}}
+.v #shop-schranke p:has(>.btn){display:flex;flex-wrap:wrap;gap:12px}
